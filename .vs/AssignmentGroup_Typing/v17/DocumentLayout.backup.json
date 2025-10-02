@@ -1,0 +1,280 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SOFTWARE\\Project C#\\TypingGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|D:\\SOFTWARE\\Project C#\\TypingGame\\assignmentgroup_typing\\lessionenglish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\lessionenglish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|D:\\SOFTWARE\\Project C#\\TypingGame\\assignmentgroup_typing\\lessionenglish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\lessionenglish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|D:\\SOFTWARE\\Project C#\\TypingGame\\assignmentgroup_typing\\lessonkhmer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\lessonkhmer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|d:\\software\\project c#\\typinggame\\assignmentgroup_typing\\lessonkhmer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\lessonkhmer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|d:\\software\\project c#\\typinggame\\assignmentgroup_typing\\formlanguage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\formlanguage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|D:\\SOFTWARE\\Project C#\\TypingGame\\assignmentgroup_typing\\formlanguage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\formlanguage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|d:\\software\\project c#\\typinggame\\assignmentgroup_typing\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|D:\\SOFTWARE\\Project C#\\TypingGame\\assignmentgroup_typing\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|d:\\software\\project c#\\typinggame\\assignmentgroup_typing\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|D:\\SOFTWARE\\Project C#\\TypingGame\\assignmentgroup_typing\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|D:\\SOFTWARE\\Project C#\\TypingGame\\assignmentgroup_typing\\formtyping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\formtyping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|d:\\software\\project c#\\typinggame\\assignmentgroup_typing\\lessionenglish.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\lessionenglish.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|d:\\software\\project c#\\typinggame\\assignmentgroup_typing\\formtyping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\formtyping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|D:\\SOFTWARE\\Project C#\\TypingGame\\assignmentgroup_typing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{717E5BA9-45C5-45CE-B057-D3A2A1C0FA99}|AssignmentGroup_Typing\\AssignmentGroup_Typing.csproj|solutionrelative:assignmentgroup_typing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 232,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Form2.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\Form2.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Form2.cs",
+              "RelativeToolTip": "AssignmentGroup_Typing\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:41:14.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormLanguage.cs [Design]",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\FormLanguage.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\FormLanguage.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\FormLanguage.cs [Design]",
+              "RelativeToolTip": "AssignmentGroup_Typing\\FormLanguage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:04:16.942Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormLanguage.cs",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\FormLanguage.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\FormLanguage.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\FormLanguage.cs",
+              "RelativeToolTip": "AssignmentGroup_Typing\\FormLanguage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:08:56.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LessionEnglish.cs [Design]",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessionEnglish.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\LessionEnglish.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessionEnglish.cs [Design]",
+              "RelativeToolTip": "AssignmentGroup_Typing\\LessionEnglish.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:00:56.209Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LessionEnglish.cs",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessionEnglish.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\LessionEnglish.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessionEnglish.cs",
+              "RelativeToolTip": "AssignmentGroup_Typing\\LessionEnglish.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:01:12.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LessonKhmer.cs [Design]",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessonKhmer.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\LessonKhmer.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessonKhmer.cs [Design]",
+              "RelativeToolTip": "AssignmentGroup_Typing\\LessonKhmer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:01:05.032Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LessonKhmer.cs",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessonKhmer.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\LessonKhmer.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessonKhmer.cs",
+              "RelativeToolTip": "AssignmentGroup_Typing\\LessonKhmer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:03:57.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Form2.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\Form2.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Form2.cs [Design]",
+              "RelativeToolTip": "AssignmentGroup_Typing\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:04:08.179Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Form1.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\Form1.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Form1.cs",
+              "RelativeToolTip": "AssignmentGroup_Typing\\Form1.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T10:33:55.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Form1.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\Form1.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Form1.cs [Design]",
+              "RelativeToolTip": "AssignmentGroup_Typing\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:02:31.403Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormTyping.cs",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\FormTyping.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\FormTyping.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\FormTyping.cs",
+              "RelativeToolTip": "AssignmentGroup_Typing\\FormTyping.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAwwA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T10:52:22.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormTyping.cs [Design]",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\FormTyping.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\FormTyping.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\FormTyping.cs [Design]",
+              "RelativeToolTip": "AssignmentGroup_Typing\\FormTyping.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:04:37.144Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LessionEnglish.Designer.cs",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessionEnglish.Designer.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\LessionEnglish.Designer.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\LessionEnglish.Designer.cs",
+              "RelativeToolTip": "AssignmentGroup_Typing\\LessionEnglish.Designer.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAApwHAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T11:35:15.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Program.cs",
+              "RelativeDocumentMoniker": "AssignmentGroup_Typing\\Program.cs",
+              "ToolTip": "D:\\SOFTWARE\\Project C#\\TypingGame\\AssignmentGroup_Typing\\Program.cs",
+              "RelativeToolTip": "AssignmentGroup_Typing\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T03:19:04.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 92,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 883,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

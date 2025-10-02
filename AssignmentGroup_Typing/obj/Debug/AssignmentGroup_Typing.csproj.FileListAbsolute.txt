@@ -1,0 +1,31 @@
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.csproj.AssemblyReference.cache
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.formLogin.resources
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.Form2.resources
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.FormLanguage.resources
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.FormTyping.resources
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.LessionEnglish.resources
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.LessonKhmer.resources
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.Properties.Resources.resources
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.csproj.GenerateResource.cache
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.csproj.CoreCompileInputs.cache
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\bin\Debug\AssignmentGroup_Typing.exe.config
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\bin\Debug\AssignmentGroup_Typing.exe
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\bin\Debug\AssignmentGroup_Typing.pdb
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.exe
+D:\Year2_BBU\Semester01\C#\AssignmentGroup_Typing\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.pdb
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.csproj.AssemblyReference.cache
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.formLogin.resources
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.Form2.resources
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.FormLanguage.resources
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.FormTyping.resources
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.LessionEnglish.resources
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.LessonKhmer.resources
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.Properties.Resources.resources
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.csproj.GenerateResource.cache
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.csproj.CoreCompileInputs.cache
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\bin\Debug\AssignmentGroup_Typing.exe.config
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\bin\Debug\AssignmentGroup_Typing.exe
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\bin\Debug\AssignmentGroup_Typing.pdb
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.exe
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.pdb
+D:\SOFTWARE\Project C#\TypingGame\AssignmentGroup_Typing\obj\Debug\AssignmentGroup_Typing.exe.config
